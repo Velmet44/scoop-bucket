@@ -1,12 +1,12 @@
 {
-    "version":  "2026.11.28.143404",
+    "version":  "2026.11.28.144143",
     "description":  "DAIN compute-node agent: donate your idle PC to a private AI inference cluster.",
     "homepage":  "https://github.com/Velmet44/DAIN",
     "license":  "Unknown",
     "architecture":  {
                          "64bit":  {
                                        "url":  "https://github.com/Velmet44/DAIN/releases/download/latest/DainNode-windows-x64.zip",
-                                       "hash":  "007deb71c7878dd03fbb6be295f296b272a1509bf6b49e53b183d160b01fac7a"
+                                       "hash":  "775d18dccd16f2a036e63b641ed2176a0f6ae4ef6ab2eb56d5a1a50e3f7d2890"
                                    }
                      },
     "bin":  "DainNode.exe",
