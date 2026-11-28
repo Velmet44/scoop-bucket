@@ -1,33 +1,33 @@
 {
-    "version":  "2026.11.28.124553",
-    "description":  "DAIN compute-node agent: donate your idle PC to a private AI inference cluster.",
-    "homepage":  "https://github.com/Velmet44/DAIN",
-    "license":  "Unknown",
-    "architecture":  {
-                         "64bit":  {
-                                       "url":  "https://github.com/Velmet44/DAIN/releases/download/latest/DainNode-windows-x64.zip",
-                                       "hash":  "83f6a82fb384b1ed7c22780fb5a4cf1545e0ebbc9a1820af0a8ccd2c2069282a"
-                                   }
-                     },
-    "bin":  "DainNode.exe",
-    "persist":  [
-                    "config.json",
-                    "shard_cache",
-                    "node_state.json"
-                ],
-    "checkver":  {
-                     "url":  "https://api.github.com/repos/Velmet44/DAIN/releases/latest",
-                     "regex":  "\"published_at\":\\s*\"(\\d{4})-(\\d{2})-(\\d{2})T(\\d{2}):(\\d{2}):(\\d{2})",
-                     "replace":  "$1.$2.$3.$4$5$6"
-                 },
-    "autoupdate":  {
-                       "architecture":  {
-                                            "64bit":  {
-                                                          "url":  "https://github.com/Velmet44/DAIN/releases/download/latest/DainNode-windows-x64.zip",
-                                                          "hash":  {
-                                                                       "url":  "$url"
-                                                                   }
-                                                      }
-                                        }
-                   }
+    "version": "2026.11.28.124553",
+    "description": "DAIN compute-node agent: donate your idle PC to a private AI inference cluster.",
+    "homepage": "https://github.com/Velmet44/DAIN",
+    "license": "Unknown",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/Velmet44/DAIN/releases/download/latest/DainNode-windows-x64.zip",
+            "hash": "83f6a82fb384b1ed7c22780fb5a4cf1545e0ebbc9a1820af0a8ccd2c2069282a"
+        }
+    },
+    "bin": "DainNode.exe",
+    "persist": [
+        "config.json",
+        "shard_cache",
+        "node_state.json"
+    ],
+    "checkver": {
+        "url": "https://api.github.com/repos/Velmet44/DAIN/releases/latest",
+        "regex": "\"published_at\":\\s*\"(\\d{4})-(\\d{2})-(\\d{2})T(\\d{2}):(\\d{2}):(\\d{2})",
+        "replace": "$1.$2.$3.$4$5$6"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/Velmet44/DAIN/releases/download/latest/DainNode-windows-x64.zip",
+                "hash": {
+                    "url": "$url"
+                }
+            }
+        }
+    }
 }
