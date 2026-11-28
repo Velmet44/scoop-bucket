@@ -6,8 +6,7 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/Velmet44/DAIN/releases/download/latest/DainNode-windows-x64.zip",
-            "hash": "8a437140b3d497e60a5387d2e34b07e5405ea317ed6acab6b5a08e7060520b97",
-            "extract_dir": "DainNode-windows-x64"
+            "hash": "8a437140b3d497e60a5387d2e34b07e5405ea317ed6acab6b5a08e7060520b97"
         }
     },
     "bin": "DainNode.exe",
@@ -27,8 +26,7 @@
                 "url": "https://github.com/Velmet44/DAIN/releases/download/latest/DainNode-windows-x64.zip",
                 "hash": {
                     "url": "$url"
-                },
-                "extract_dir": "DainNode-windows-x64"
+                }
             }
         }
     }
