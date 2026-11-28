@@ -1,33 +1,33 @@
 {
-    "version": "2026.11.28.095814",
-    "description": "DAIN compute-node agent: donate your idle PC to a private AI inference cluster.",
-    "homepage": "https://github.com/Velmet44/DAIN",
-    "license": "Unknown",
-    "architecture": {
-        "64bit": {
-            "url": "https://github.com/Velmet44/DAIN/releases/download/latest/DainNode-windows-x64.zip",
-            "hash": "f862d76f731ade7e3a4fd5a728bce99fe00609a6a16a09bd6fce286efd1687da"
-        }
-    },
-    "bin": "DainNode.exe",
-    "persist": [
-        "config.json",
-        "shard_cache",
-        "node_state.json"
-    ],
-    "checkver": {
-        "url": "https://api.github.com/repos/Velmet44/DAIN/releases/latest",
-        "regex": "\"published_at\":\\s*\"(\\d{4})-(\\d{2})-(\\d{2})T(\\d{2}):(\\d{2}):(\\d{2})",
-        "replace": "$1.$2.$3.$4$5$6"
-    },
-    "autoupdate": {
-        "architecture": {
-            "64bit": {
-                "url": "https://github.com/Velmet44/DAIN/releases/download/latest/DainNode-windows-x64.zip",
-                "hash": {
-                    "url": "$url"
-                }
-            }
-        }
-    }
+    "version":  "2026.11.28.110700",
+    "description":  "DAIN compute-node agent: donate your idle PC to a private AI inference cluster.",
+    "homepage":  "https://github.com/Velmet44/DAIN",
+    "license":  "Unknown",
+    "architecture":  {
+                         "64bit":  {
+                                       "url":  "https://github.com/Velmet44/DAIN/releases/download/latest/DainNode-windows-x64.zip",
+                                       "hash":  "672887cf5980c8ff8adcf1e134be1341d309f94bc89737639c27f6f1155a876f"
+                                   }
+                     },
+    "bin":  "DainNode.exe",
+    "persist":  [
+                    "config.json",
+                    "shard_cache",
+                    "node_state.json"
+                ],
+    "checkver":  {
+                     "url":  "https://api.github.com/repos/Velmet44/DAIN/releases/latest",
+                     "regex":  "\"published_at\":\\s*\"(\\d{4})-(\\d{2})-(\\d{2})T(\\d{2}):(\\d{2}):(\\d{2})",
+                     "replace":  "$1.$2.$3.$4$5$6"
+                 },
+    "autoupdate":  {
+                       "architecture":  {
+                                            "64bit":  {
+                                                          "url":  "https://github.com/Velmet44/DAIN/releases/download/latest/DainNode-windows-x64.zip",
+                                                          "hash":  {
+                                                                       "url":  "$url"
+                                                                   }
+                                                      }
+                                        }
+                   }
 }
